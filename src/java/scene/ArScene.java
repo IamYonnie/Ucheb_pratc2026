@@ -3,6 +3,7 @@ package scene;
 import rules.AssetCheckRule;
 
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
@@ -16,7 +17,7 @@ public class ArScene {
     private final List<String> availableFiles = new ArrayList<>();
     // Объекты на сцене
     private final List<SceneObject> objects;
-
+    
     // Эталонные позиции для сброса
     private final Map<String, int[]> standardPositions;
 
@@ -30,6 +31,18 @@ public class ArScene {
             throw new IllegalArgumentException("Имя файла обязательно");
         }
         availableFiles.add(fileName.trim());
+    }
+
+
+    public void setAvailableFiles(Collection<String> fileNames) {
+        availableFiles.clear();
+        if (fileNames != null) {
+            for (String f : fileNames) {
+                if (f != null && !f.isBlank()) {
+                    availableFiles.add(f.trim());
+                }
+            }
+        }
     }
 
     public List<String> getAvailableFiles() {
