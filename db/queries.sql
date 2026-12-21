@@ -22,7 +22,7 @@ SELECT es.id AS kit_id, es.lab_work_id, e.id AS equipment_id,
        e.name, e.type, es.quantity
 FROM equipment_set es
 JOIN equipment e ON e.id = es.equipment_id
-WHERE es.lab_work_id = :lab_work_id
+WHERE es.lab_work_id = 'LAB_01'
 ORDER BY e.name;
 
 -- 4. Отчёты по работе
