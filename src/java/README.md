@@ -10,18 +10,12 @@
 
 ## Сборка и запуск
 1. Скачать проект (папка src/java)
-2. Создать базу `ar_lab` и выполнить `db/AR_schema.sql`, затем `db/AR_seed.sql`
+2. Создать базу `ar_lab` и выполнить `db/schema.sql`, затем `db/seed.sql`
 3. Скопировать `config/database.properties.example` в `config/database.properties` и вписать параметры подключения
 4. Открыть папку src/java в VS Code
 5. Установить расширение Extension Pack for Java
 6. Открыть файл app/Main.java
 7. Нажать Run
-
-Для запуска из командной строки:
-bash
-cd src/java
-javac -encoding UTF-8 -cp "lib/*" -d build @sources.txt
-java -Dfile.encoding=UTF-8 -cp "build:lib/*" app.Main
 
 Аргументом командной строки можно передать ID работы (`LAB_01`, `LAB_02`).
 
